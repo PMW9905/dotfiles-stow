@@ -222,7 +222,7 @@ hl.device({
 local mainMod = "SUPER"
 
 -- Screenshots
-hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("hyprshot -m region"))
+hl.bind(mainMod .. " + SHIFT + P", hl.dsp.exec_cmd("hyprshot -m region"))
 
 -- Applications
 hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal))
@@ -259,9 +259,9 @@ hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:mag
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
 hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 
--- Scroll through existing workspaces with mainMod + ctrl + arrow
-hl.bind(mainMod .. " + CTRL + H", hl.dsp.focus({ workspace = "e-1" }))
-hl.bind(mainMod .. " + CTRL + L", hl.dsp.focus({ workspace = "e+1" }))
+-- Scroll through existing workspaces with mainMod + shift + arrow
+hl.bind(mainMod .. " + SHIFT + H", hl.dsp.focus({ workspace = "e-1" }))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.focus({ workspace = "e+1" }))
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
 hl.bind(mainMod .. " + mouse:272", hl.dsp.window.drag(), { mouse = true })
